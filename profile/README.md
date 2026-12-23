@@ -1,3 +1,5 @@
+![Byfor — Building software that moves work forward](../byfor-profile.png)
+
 # byfor.
 
 ### Building software that moves work forward.
